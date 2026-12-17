@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-build/
+venv/
+# Build output
+build/*.log
+dist/
+*.spec.bak
+# Local data and secrets: never commit these
+*.sqlite3
+vault.dat
+vault.key
+providers.json
+settings.json
+hardware.json
+Attachments/
+Backups/
+cache/
+# Copyrighted music kept for personal use only
+personal_audio/*
+!personal_audio/README.txt
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
